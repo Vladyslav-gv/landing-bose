@@ -1,0 +1,21 @@
+@use '../abstracts' as *;
+
+.fav {
+  --icon-size: #{rem(16)};
+
+  display: none;
+  width: var(--control);
+  height: var(--control);
+  color: var(--color-white);
+  background: var(--color-accent);
+  border-radius: 50%;
+  transition: background-color 0.2s;
+
+  @include mq(md) {
+    @include flex-center;
+  }
+
+  &:hover {
+    background: var(--color-accent-hover);
+  }
+}

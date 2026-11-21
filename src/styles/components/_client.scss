@@ -1,0 +1,49 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+$client-styles: (
+  1: (
+    'font': var(--font-heading),
+    'weight': 700,
+    'spacing': 3px,
+  ),
+  2: (
+    'font': var(--font-logo),
+    'weight': 700,
+    'spacing': 0,
+  ),
+  3: (
+    'font': var(--font-body),
+    'weight': 700,
+    'spacing': 1px,
+  ),
+  4: (
+    'font': var(--font-heading),
+    'weight': 300,
+    'spacing': 4px,
+  ),
+  5: (
+    'font': var(--font-body),
+    'weight': 300,
+    'spacing': 2px,
+  ),
+  6: (
+    'font': var(--font-heading),
+    'weight': 400,
+    'spacing': 1px,
+  ),
+);
+
+.client {
+  font-size: rem(18);
+  color: var(--color-muted);
+  text-transform: uppercase;
+}
+
+@each $n, $s in $client-styles {
+  .client--#{$n} {
+    font-family: map.get($s, 'font');
+    font-weight: map.get($s, 'weight');
+    letter-spacing: map.get($s, 'spacing');
+  }
+}
