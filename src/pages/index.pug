@@ -7,19 +7,8 @@ block prepend styles
   include ../includes/preload-fonts
 
 block data
-  include ../data/index
+  include ../data/site
 
 block content
-  a.skip-link(href="#main") Skip to content
-  include ../components/header
   main#main
-    include ../components/sections/hero
-    include ../components/sections/works
-    include ../components/sections/cta
-    include ../components/sections/services
-    include ../components/sections/stats
-    include ../components/sections/clients
-    include ../components/sections/journal
-  include ../components/footer
-  a.to-top(href="#top" aria-label="Back to top")
-  +icon("arrow-up")
+    h1 Bose
