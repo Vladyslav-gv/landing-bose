@@ -12,7 +12,7 @@
 }
 
 // Контур фокусу; параметри мають значення за замовчуванням
-@mixin focus-ring($color: var(--color-focus), $offset: 2px) {
+@mixin focus-ring($color: var(--color-ink), $offset: 3px) {
   outline: 2px solid $color;
   outline-offset: $offset;
 }
@@ -33,11 +33,11 @@
   border: 0;
 }
 
-// Підключення локального WOFF2-шрифту
-@mixin font-face($family, $file, $weight: 400) {
+// Підключення локального WOFF2-шрифту (стиль і вага можуть бути діапазоном)
+@mixin font-face($family, $file, $weight: 400, $style: normal) {
   @font-face {
     font-family: $family;
-    font-style: normal;
+    font-style: $style;
     font-weight: $weight;
     font-display: swap;
     src: url('/src/assets/fonts/#{$file}.woff2') format('woff2');

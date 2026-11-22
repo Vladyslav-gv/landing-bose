@@ -1,8 +1,8 @@
 @use 'sass:map';
 
 $breakpoints: (
-  md: 768px,
-  lg: 1280px,
+  md: 744px,
+  lg: 1260px,
 );
 
 // Mobile first: лише min-width, значення беруться з map-а

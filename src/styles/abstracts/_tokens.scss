@@ -2,146 +2,156 @@
 
 // Кольори -> CSS custom properties --color-*
 $colors: (
-  'accent': #f95858,
-  'accent-hover': #e44646,
-  'teal': #2cd5c4,
-  'text-dark': #3a3a3c,
-  'text': #666a6e,
-  'muted': #9aa0a6,
-  'bg-light': #f0f3f4,
-  'border': #e1e5e8,
-  'footer': #2a2a2d,
-  'overlay': rgb(30 32 36 / 82%),
+  'ink': #292929,
+  'ink-soft': #3e3e3e,
+  'ink-pressed': #111,
+  'label': #9fadc2,
+  'placeholder': #7e7e83,
+  'field': #f8f8fa,
+  'field-border': #d5d7de,
+  'menu-bg': #e8eff9,
   'white': #fff,
-  'footer-border': rgb(255 255 255 / 12%),
-  'footer-field': rgb(255 255 255 / 6%),
-  'footer-text': #b4b8bc,
-  'focus': var(--color-text-dark),
-  'social-behance': #f5a623,
-  'social-facebook': #3b6ac2,
-  'social-linkedin': #1f8cc9,
-  'social-dribbble': #ea5b95,
-  'social-instagram': #e55b8a,
 );
 
 // Шрифти -> --font-*
 $fonts: (
-  'heading': '"Oswald", "Arial Narrow", sans-serif',
-  'body': '"Open Sans", Arial, sans-serif',
-  'logo': '"Dancing Script", cursive',
+  'base': '"Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif',
 );
 
-// Решта токенів. base = mobile (375), md = tablet, lg = desktop.
-// Якщо ключа немає, значення успадковується з попереднього брейкпоінта.
+// Решта токенів -> --<назва>
 $tokens: (
-  'fs-hero': (
-    base: rem(26),
-    md: rem(32),
-    lg: rem(40),
-  ),
-  'fs-cta': (
-    base: rem(22),
-    md: rem(24),
-    lg: rem(28),
-  ),
-  'fs-section': (
-    base: rem(18),
-  ),
-  'fs-ui': (
-    base: rem(12),
-    md: rem(13),
-  ),
-  'fs-body': (
-    base: rem(14),
-  ),
-  'lh-body': (
-    base: 1.5714,
-  ),
-  'fs-quote': (
-    base: rem(16),
-    md: rem(19),
-    lg: rem(22),
-  ),
-  'fs-stat': (
-    base: rem(38),
+  // Типографіка
+  'fs-h': (
+    base: rem(32),
     md: rem(40),
     lg: rem(48),
   ),
-  'fs-logo': (
+  'lh-h': (
+    base: 1,
+  ),
+  'ls-h': (
+    base: -1.5px,
+  ),
+  'fs-category': (
+    base: rem(16),
+    md: rem(24),
+  ),
+  'fs-text': (
+    base: rem(16),
+  ),
+  'lh-text': (
+    base: rem(27),
+  ),
+  'lh-compact': (
+    base: 1.4,
+  ),
+  'fs-field': (
+    base: rem(14),
+  ),
+  'lh-field': (
+    base: rem(20),
+  ),
+  'fs-menu': (
     base: rem(22),
-    md: rem(26),
   ),
-  'fs-logo-mark': (
-    base: rem(34),
-    md: rem(40),
-  ),
-  'fs-small': (
+  'fs-caption': (
     base: rem(12),
   ),
-  'ls-hero': (
-    base: 3px,
+  'ls-caps': (
+    base: 2px,
   ),
-  'ls-section': (
-    base: 1.5px,
+
+  // Сітка
+  'grid-columns': (
+    base: 2,
+    md: 6,
+    lg: 12,
   ),
-  'ls-ui': (
-    base: 1px,
-  ),
-  'section-gap': (
-    base: 56px,
-    md: 72px,
-    lg: 90px,
-  ),
-  'gutter': (
+  'grid-gutter': (
     base: 20px,
-    md: 40px,
-    lg: 90px,
+    md: 24px,
   ),
-  'container-max': (
-    base: 1100px,
+  'grid-margin': (
+    base: 20px,
+    md: 72px,
+    lg: 120px,
   ),
-  'grid-gap': (
-    base: 12px,
-    lg: 14px,
+  'grid-max': (
+    base: none,
+    lg: 1260px,
   ),
-  'gap-items': (
-    base: 24px,
-  ),
-  'gap-block': (
-    base: 32px,
-  ),
-  'box-pad': (
-    base: 24px,
-    md: 32px,
-    lg: 40px,
-  ),
-  'card-ratio': (
-    base: '1 / 0.72',
-    md: '1 / 0.79',
-  ),
-  'icon-service': (
+
+  // Шапка, hero, меню, банер
+  'header-h': (
     base: 72px,
     md: 96px,
   ),
-  'post-thumb': (
-    base: 96px,
-    md: 150px,
+  'header-gap': (
+    base: 32px,
   ),
-  'header-h': (
+  'logo-w': (
+    base: 125px,
+    md: 188px,
+  ),
+  'logo-h': (
+    base: 16px,
+    md: 24px,
+  ),
+  'icon-size': (
+    base: 24px,
+    md: 32px,
+  ),
+  'hero-h': (
+    base: 568px,
+    md: 992px,
+    lg: 720px,
+  ),
+  'hero-offset': (
     base: 64px,
-    md: 72px,
   ),
-  'control': (
+  'wave-w': (
+    base: 48px,
+    md: 63px,
+  ),
+  'wave-h': (
+    base: 58px,
+    md: 76px,
+  ),
+  'menu-h': (
+    base: 568px,
+    md: 992px,
+    lg: 700px,
+  ),
+  'banner-h': (
+    base: 200px,
+    md: 400px,
+    lg: 460px,
+  ),
+  'section-gap': (
+    base: 64px,
+    md: 120px,
+  ),
+
+  // Кнопка й поля
+  'button-h': (
+    base: 56px,
+  ),
+  'button-pad': (
+    base: 48px,
+  ),
+  'field-h': (
+    base: 48px,
+  ),
+  'field-pad': (
+    base: 16px,
+  ),
+  'textarea-h': (
+    base: 148px,
+  ),
+  'radius-pill': (
     base: 40px,
-    md: 36px,
   ),
-  'control-top': (
-    base: 44px,
-  ),
-  'z-header': (
-    base: 100,
-  ),
-  'z-top': (
-    base: 90,
+  'radius-box': (
+    base: 16px,
   ),
 );
