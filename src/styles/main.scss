@@ -1,4 +1,5 @@
 // Єдина точка входу. Порядок підключення = порядок у вихідному CSS.
+@use 'layers';
 @use 'reset' as *;
 @use 'base' as *;
 @use 'layout' as *;
