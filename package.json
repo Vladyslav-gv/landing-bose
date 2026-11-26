@@ -9,9 +9,10 @@
     "preview": "vite preview",
     "images": "node scripts/images.js",
     "format": "prettier --write .",
-    "lint": "npm run lint:styles && npm run lint:format",
+    "lint": "npm run lint:styles && npm run lint:format && npm run check:layers",
     "lint:styles": "stylelint \"src/**/*.scss\"",
     "lint:format": "prettier --check .",
+    "check:layers": "node scripts/check-layers.js",
     "prepare": "husky"
   },
   "devDependencies": {
