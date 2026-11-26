@@ -10,22 +10,24 @@
   }
 }
 
-:root {
-  @each $name, $value in $colors {
-    --color-#{$name}: #{$value};
+@layer base {
+  :root {
+    @each $name, $value in $colors {
+      --color-#{$name}: #{$value};
+    }
+
+    @each $name, $value in $fonts {
+      --font-#{$name}: #{$value};
+    }
+
+    @include tokens-at(base);
   }
 
-  @each $name, $value in $fonts {
-    --font-#{$name}: #{$value};
-  }
-
-  @include tokens-at(base);
-}
-
-@each $bp in (md, lg) {
-  @include mq($bp) {
-    :root {
-      @include tokens-at($bp);
+  @each $bp in (md, lg) {
+    @include mq($bp) {
+      :root {
+        @include tokens-at($bp);
+      }
     }
   }
 }

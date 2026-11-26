@@ -1,23 +1,17 @@
 @use '../abstracts' as *;
 
-// Плавне прокручування; scroll-padding-top компенсує фіксовану шапку
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: var(--header-h);
-}
+@layer base {
+  body {
+    min-height: 100vh;
+    font-family: var(--font-base);
+    font-size: var(--fs-text);
+    line-height: var(--lh-text);
+    color: var(--color-ink);
+    background-color: var(--color-white);
+  }
 
-body {
-  min-height: 100vh;
-  padding-top: var(--header-h);
-  font-family: var(--font-body);
-  font-size: var(--fs-body);
-  font-weight: 400;
-  line-height: var(--lh-body);
-  color: var(--color-text);
-  text-rendering: optimizelegibility;
-  background-color: var(--color-white);
-}
-
-:focus-visible {
-  @include focus-ring;
+  // Видимий фокус для всіх інтерактивних елементів (у макеті його немає)
+  :focus-visible {
+    @include focus-ring;
+  }
 }
