@@ -1,0 +1,41 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: var(--button-h);
+    padding-inline: var(--button-pad);
+    font-family: inherit;
+    font-size: var(--fs-text);
+    font-weight: 700;
+    line-height: var(--lh-text);
+    color: var(--color-white);
+    text-decoration: none;
+    cursor: pointer;
+    background-color: var(--color-ink);
+    border: 3px solid var(--color-ink);
+    border-radius: var(--radius-pill);
+    transition:
+      color 0.2s ease,
+      background-color 0.2s ease,
+      border-color 0.2s ease;
+
+    &:hover {
+      color: var(--color-ink);
+      background-color: var(--color-white);
+    }
+
+    &:active {
+      color: var(--color-white);
+      background-color: var(--color-ink-pressed);
+      border-color: var(--color-ink-pressed);
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+  }
+}

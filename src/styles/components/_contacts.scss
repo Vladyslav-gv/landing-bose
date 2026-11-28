@@ -1,0 +1,84 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .contacts {
+    padding-block: var(--section-gap);
+  }
+
+  .contacts__title {
+    grid-column: 1 / -1;
+    margin-block-end: 48px;
+  }
+
+  .contacts__inner {
+    row-gap: 48px;
+  }
+
+  .contacts__form {
+    display: flex;
+    flex-direction: column;
+    grid-column: 1 / -1;
+
+    @include mq(md) {
+      grid-column: 1 / 4;
+    }
+
+    @include mq(lg) {
+      grid-column: 1 / 6;
+    }
+  }
+
+  .contacts__field {
+    margin-block-end: 16px;
+  }
+
+  .contacts__field--area {
+    margin-block-end: 32px;
+  }
+
+  .contacts__submit {
+    width: 100%;
+  }
+
+  .contacts__info {
+    display: flex;
+    flex-direction: column;
+    grid-column: 1 / -1;
+    gap: 24px;
+    font-style: normal;
+
+    @include mq(md) {
+      grid-column: 4 / -1;
+    }
+
+    @include mq(lg) {
+      grid-column: 8 / 11;
+    }
+  }
+
+  .contacts__label {
+    margin: 0 0 8px;
+    font-size: var(--fs-field);
+    font-weight: 400;
+    line-height: var(--lh-compact);
+    color: var(--color-label);
+  }
+
+  .contacts__value {
+    display: inline-block;
+    font-size: var(--fs-text);
+    font-weight: 400;
+    line-height: var(--lh-compact);
+    color: var(--color-ink-soft);
+    text-decoration: none;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: var(--color-ink);
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+  }
+}
