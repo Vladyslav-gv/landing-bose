@@ -1,0 +1,39 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .categories {
+    padding-block-start: var(--section-gap);
+  }
+
+  .categories__title {
+    grid-column: 1 / -1;
+    margin-block-end: 48px;
+
+    @include mq(md) {
+      margin-block-end: 64px;
+    }
+  }
+
+  .categories__list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-block-end: 40px;
+
+    @include mq(md) {
+      gap: 64px;
+    }
+  }
+
+  .categories__cta {
+    grid-column: 1 / -1;
+
+    @include mq(md) {
+      grid-column: 2 / -2;
+    }
+
+    @include mq(lg) {
+      grid-column: 5 / 9;
+    }
+  }
+}

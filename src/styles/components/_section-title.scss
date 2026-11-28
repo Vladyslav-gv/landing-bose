@@ -1,0 +1,15 @@
+@layer components {
+  .section-title {
+    margin: 0;
+    font-size: var(--fs-h);
+    font-weight: 700;
+    line-height: var(--lh-h);
+    color: var(--color-ink);
+    text-align: center;
+    letter-spacing: var(--ls-h);
+  }
+
+  .section-title--left {
+    text-align: start;
+  }
+}

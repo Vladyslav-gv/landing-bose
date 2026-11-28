@@ -1,0 +1,48 @@
+@layer components {
+  .product-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .product-card__media {
+    margin-block-end: 32px;
+    overflow: hidden;
+  }
+
+  .product-card__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .product-card:hover .product-card__img {
+    transform: scale(1.04);
+  }
+
+  .product-card__title {
+    margin: 0 0 8px;
+    font-size: var(--fs-text);
+    font-weight: 700;
+    line-height: var(--lh-compact);
+    color: var(--color-ink);
+  }
+
+  .product-card__category {
+    margin: 0 0 12px;
+    font-size: var(--fs-text);
+    font-weight: 400;
+    line-height: var(--lh-compact);
+    color: var(--color-ink);
+  }
+
+  .product-card__price {
+    margin: 0;
+    font-size: var(--fs-text);
+    font-weight: 700;
+    line-height: var(--lh-compact);
+    color: var(--color-ink);
+  }
+}

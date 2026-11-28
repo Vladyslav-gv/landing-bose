@@ -1,0 +1,59 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .benefits {
+    padding-block-start: var(--section-gap);
+  }
+
+  .benefits__inner {
+    row-gap: 32px;
+  }
+
+  .benefits__title {
+    grid-column: 1 / -1;
+
+    @include mq(md) {
+      grid-column: 1 / 4;
+    }
+
+    @include mq(lg) {
+      grid-column: 1 / 6;
+    }
+  }
+
+  .benefits__content {
+    grid-column: 1 / -1;
+
+    @include mq(md) {
+      grid-column: 4 / -1;
+    }
+
+    @include mq(lg) {
+      grid-column: 6 / 11;
+    }
+  }
+
+  .benefits__list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0;
+    margin: 0 0 40px;
+    list-style: none;
+  }
+
+  .benefits__item {
+    font-size: var(--fs-text);
+    font-weight: 700;
+    line-height: var(--lh-compact);
+    color: var(--color-ink);
+  }
+
+  .benefits__text {
+    margin: 0;
+    font-size: var(--fs-text);
+    font-weight: 400;
+    line-height: var(--lh-text);
+    color: var(--color-ink);
+  }
+}

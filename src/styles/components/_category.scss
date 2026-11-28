@@ -1,0 +1,67 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .category__photos {
+    margin-block-end: 16px;
+  }
+
+  .category__photo {
+    overflow: hidden;
+  }
+
+  .category__photo--wide {
+    grid-column: span 1;
+
+    @include mq(md) {
+      grid-column: span 4;
+    }
+
+    @include mq(lg) {
+      grid-column: span 8;
+    }
+  }
+
+  .category__photo--narrow {
+    grid-column: span 1;
+
+    @include mq(md) {
+      grid-column: span 2;
+    }
+
+    @include mq(lg) {
+      grid-column: span 4;
+    }
+  }
+
+  .category__photos--reverse .category__photo--narrow {
+    order: -1;
+  }
+
+  .category__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .category__photo--wide .category__img {
+    @include mq(md) {
+      aspect-ratio: auto;
+    }
+  }
+
+  .category__photo:hover .category__img {
+    transform: scale(1.04);
+  }
+
+  .category__title {
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: var(--fs-category);
+    font-weight: 700;
+    line-height: var(--lh-compact);
+    color: var(--color-ink);
+  }
+}
