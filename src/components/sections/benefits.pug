@@ -1,0 +1,8 @@
+section#how-to-buy.benefits
+  .grid.benefits__inner
+    h2.section-title.section-title--left.benefits__title= benefits.title
+    .benefits__content
+      ul.benefits__list
+        each point in benefits.items
+          li.benefits__item= point
+      p.benefits__text= benefits.text

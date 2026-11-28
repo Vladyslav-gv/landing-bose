@@ -1,14 +1,16 @@
 extends ../layouts/main
 
-block append meta
-  include ../includes/meta
-
-block prepend styles
-  include ../includes/preload-fonts
-
 block data
   include ../data/site
 
 block content
-  main#main
-    h1 Bose
+  input#menu-toggle.menu-toggle.visually-hidden(type="checkbox")
+  include ../components/header
+  include ../components/menu
+  main
+    include ../components/sections/hero
+    include ../components/sections/recommended
+    include ../components/sections/categories
+    include ../components/sections/benefits
+    include ../components/sections/contacts
+  include ../components/footer

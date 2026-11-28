@@ -1,7 +1,17 @@
-section.hero(aria-labelledby="hero-title")
-  .container
-    h1#hero-title.hero__title We’re Keepsake, a digital &amp; branding agency
-    p.hero__text Specialising in web design, motion, print and identity. We love to turn ideas into beautiful things.
-    .hero__actions
-      +btn("See our works", "#works")
-      +btn("Get in touch", "#contact", "secondary")
+section.hero
+  +picture("hero", "", {
+    widths: [800, 1296, 1600, 2592],
+    width: 1296,
+    height: 992,
+    sizes: "100vw",
+    lazy: false,
+    priority: true,
+    cls: "hero__bg",
+  })
+  .grid.hero__inner
+    .hero__content
+      +icon("wave").hero__wave
+      h1.hero__title
+        | The world shades.
+        br
+        | Your music shines.

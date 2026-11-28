@@ -1,0 +1,45 @@
+section#contacts.contacts
+  .grid
+    h2.section-title.contacts__title Contact us
+  .grid.contacts__inner
+    form.contacts__form(action="#" method="post")
+      .field.contacts__field
+        label.visually-hidden(for="contact-name") Name
+        input#contact-name.field__input(
+          type="text"
+          name="name"
+          autocomplete="name"
+          placeholder="Name"
+          required
+        )
+      .field.contacts__field
+        label.visually-hidden(for="contact-email") Email
+        input#contact-email.field__input(
+          type="email"
+          name="email"
+          autocomplete="email"
+          placeholder="Email"
+          required
+        )
+      .field.contacts__field.contacts__field--area
+        label.visually-hidden(for="contact-message") Message
+        textarea#contact-message.field__input.field__input--area(
+          name="message"
+          placeholder="Message"
+          required
+        )
+      +btn("Send").contacts__submit(type="submit")
+    address.contacts__info
+      .contacts__group
+        p.contacts__label Phone
+        a.contacts__value(href=site.phoneHref)= site.phoneDisplay
+      .contacts__group
+        p.contacts__label Email
+        a.contacts__value(href=`mailto:${site.email}`)= site.email
+      .contacts__group
+        p.contacts__label Address
+        a.contacts__value(href=site.addressHref target="_blank" rel="noopener noreferrer")
+          each line, idx in site.addressLines
+            if idx > 0
+              br
+            = line

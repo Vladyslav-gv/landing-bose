@@ -1,8 +1,94 @@
 -
   const site = {
-    name: 'Keepsake',
-    email: 'hello@keepsake.studio',
-    phone: '+44 20 1234 5678',
-    phoneHref: 'tel:+442012345678',
-    year: 2026
+    phoneDisplay: '+1 234 555-55-55',
+    phoneHref: 'tel:+12345555555',
+    email: 'hello@miami.com',
+    addressLines: [
+      '400 first ave.',
+      'suite 700',
+      'Minneapolis, MN 55401',
+    ],
+    addressHref: 'https://maps.google.com/?q=400+first+ave+suite+700+Minneapolis+MN+55401',
+  }
+
+  const navItems = [
+    { label: 'Home', href: '#top' },
+    { label: 'Recommended', href: '#recommended' },
+    { label: 'Categories', href: '#categories' },
+    { label: 'How to buy', href: '#how-to-buy' },
+    { label: 'Contacts', href: '#contacts' },
+  ]
+
+  const recommended = [
+    {
+      image: 'product-1',
+      alt: 'Bose portable Smart speaker in silver',
+      title: 'Bose portable Smart speaker',
+      category: 'Smart home',
+      price: '$ 399.00',
+    },
+    {
+      image: 'product-2',
+      alt: 'SoundLink Flex Bluetooth speaker in dark blue',
+      title: 'SoundLink Flex Bluetooth speaker',
+      category: 'Portable bluetooth',
+      price: '$ 149.00',
+    },
+    {
+      image: 'product-3',
+      alt: 'SoundLink Color Bluetooth speaker II in white',
+      title: 'SoundLink Color Bluetooth speaker II',
+      category: 'Portable bluetooth',
+      price: '$ 129.00',
+    },
+  ]
+
+  const categories = [
+    {
+      title: 'Headphones & earbuds',
+      reverse: false,
+      wide: {
+        image: 'category-headphones-wide',
+        alt: 'Woman wearing Bose wireless earbuds',
+      },
+      narrow: {
+        image: 'category-headphones-narrow',
+        alt: 'Woman wearing Bose over-ear headphones',
+      },
+    },
+    {
+      title: 'Speakers',
+      reverse: false,
+      wide: {
+        image: 'category-speakers-wide',
+        alt: 'Bose portable speaker on a shelf',
+      },
+      narrow: {
+        image: 'category-speakers-narrow',
+        alt: 'Bose Bluetooth speaker in hand',
+      },
+    },
+    {
+      title: 'Audio sunglasses',
+      reverse: true,
+      wide: {
+        image: 'category-sunglasses-wide',
+        alt: 'Woman wearing Bose audio sunglasses outdoors',
+      },
+      narrow: {
+        image: 'category-sunglasses-narrow',
+        alt: 'Man wearing Bose audio sunglasses',
+      },
+    },
+  ]
+
+  const benefits = {
+    title: 'Why buy direct from Bose',
+    items: [
+      'Free 2-day shipping and returns',
+      '90-day risk-free trial',
+      'World class customer service',
+      'My Bose account management',
+    ],
+    text: "A great product is more than what's in the box. It's a promise of premium performance, world-class support, and everything you expect from a trusted brand. It's just one of many reasons why you'll shop with confidence on Bose.com.",
   }
