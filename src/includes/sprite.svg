@@ -1,110 +1,22 @@
-<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
-      <symbol id="i-heart" viewBox="0 0 24 24">
-        <path
-          fill="currentColor"
-          d="M12 21C5 16.5 2 12.5 2 8.8 2 6.2 4 4.2 6.6 4.2c1.9 0 3.6 1 5.4 3 1.8-2 3.5-3 5.4-3C20 4.2 22 6.2 22 8.8 22 12.5 19 16.5 12 21z"
-        />
-      </symbol>
-      <symbol id="i-burger" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
-      </symbol>
-      <symbol id="i-close" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
-      </symbol>
-      <symbol id="i-chevron" viewBox="0 0 24 24">
-        <path
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          d="M9 6l6 6-6 6"
-        />
-      </symbol>
-      <symbol id="i-plus" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" d="M12 5v14M5 12h14" />
-      </symbol>
-      <symbol id="i-arrow-up" viewBox="0 0 24 24">
-        <path
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          d="M12 19V5M5 12l7-7 7 7"
-        />
-      </symbol>
-      <symbol id="i-mail" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="5" width="18" height="14" />
-          <path d="M3 7l9 6 9-6" />
-        </g>
-      </symbol>
-      <symbol id="i-check" viewBox="0 0 24 24">
-        <path
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2.5"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          d="M5 12.5l4.5 4.5L19 7.5"
-        />
-      </symbol>
-      <symbol id="i-monitor" viewBox="0 0 48 48">
-        <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="6" y="9" width="36" height="25" />
-          <path d="M18 41h12M24 34v7" />
-          <path d="M12 16h14M12 22h8" stroke="#2CD5C4" />
-        </g>
-      </symbol>
-      <symbol id="i-film" viewBox="0 0 48 48">
-        <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="6" y="10" width="36" height="28" />
-          <path d="M15 10v28M33 10v28M6 19h9M6 29h9M33 19h9M33 29h9" />
-          <path d="M22 19l7 5-7 5z" stroke="#2CD5C4" />
-        </g>
-      </symbol>
-      <symbol id="i-print" viewBox="0 0 48 48">
-        <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M14 18V7h20v11" />
-          <path d="M14 36H8V18h32v18h-6" />
-          <rect x="14" y="29" width="20" height="12" />
-          <path d="M18 34h12" stroke="#2CD5C4" />
-        </g>
-      </symbol>
-      <symbol id="i-behance" viewBox="0 0 24 24">
-        <path
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          d="M3.5 7h5a2.5 2.5 0 010 5h-5zM3.5 12h5.5a2.5 2.5 0 010 5H3.5zM14 14.5h6.5a3 3 0 10-6 0zM15 8.5h5"
-        />
-      </symbol>
-      <symbol id="i-facebook" viewBox="0 0 24 24">
-        <path
-          fill="currentColor"
-          d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V13h2.8v8z"
-        />
-      </symbol>
-      <symbol id="i-linkedin" viewBox="0 0 24 24">
-        <path
-          fill="currentColor"
-          d="M5 9h3v10H5zM6.5 4.5a1.8 1.8 0 110 3.6 1.8 1.8 0 010-3.6zM10 9h2.9v1.4c.5-.9 1.6-1.6 3.1-1.6 3 0 3.5 2 3.5 4.5V19h-3v-5c0-1.2 0-2.5-1.6-2.5S13 12.8 13 14v5h-3z"
-        />
-      </symbol>
-      <symbol id="i-dribbble" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <circle cx="12" cy="12" r="9" />
-          <path d="M3.5 10.5c5 .5 11-1 14-5.5M8 3.5c3 3 6 9 7 17M21 12.5c-4-1-9 0-12.5 5.5" />
-        </g>
-      </symbol>
-      <symbol id="i-instagram" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" stroke-width="2">
-          <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
-          <circle cx="12" cy="12" r="4" />
-        </g>
-        <circle cx="17" cy="7" r="1.2" fill="currentColor" />
-      </symbol>
-    </svg>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+  <symbol id="i-logo" viewBox="0 0 191 24">
+    <path fill="currentColor" fill-rule="evenodd" d="M184.66 5.26L184 5.55L183.43 6.12L183.24 7.55L184 8.61L184.66 8.89L185.52 8.89L186.56 8.22L186.85 7.75L186.94 6.79L186.28 5.64L185.42 5.26ZM184.38 5.64L185.52 5.55L186.66 6.69L186.47 7.84L185.52 8.61L184.19 8.41L183.52 7.55L183.52 6.6ZM184.38 6.12L184.38 8.03L184.66 8.03L184.66 7.17L184.76 7.08L185.04 7.08L185.61 8.03L185.9 8.03L185.33 7.17L185.9 6.98L185.99 6.79L185.9 6.22L185.71 6.12ZM184.66 6.31L184.76 6.22L185.52 6.22L185.8 6.5L185.8 6.69L185.42 6.98L184.76 6.98L184.66 6.88ZM130.2 23.04L160.33 23.04L162.42 19.41L145.32 19.31L148.64 13.77L165.84 13.77L167.84 10.23L150.83 10.23L150.73 10.04L153.96 4.49L186.47 4.49L186.47 0.96L143.13 0.96ZM97.32 21.8L97.99 22.66L99.22 23.04L123.27 23.04L124.88 22.66L126.69 21.51L127.64 20.27L131.73 13.29L131.73 11.47L131.16 10.71L130.01 10.23L116.42 10.23L118.42 6.5L119.85 4.88L120.51 4.59L121.75 4.49L122.41 4.78L122.79 5.26L122.79 6.31L122.51 6.88L135.53 6.88L137.14 4.02L137.43 3.06L137.33 1.82L136.86 1.24L136.1 0.96L111.01 0.96L109.68 1.24L108.63 1.82L107.78 2.68L103.02 10.8L102.74 11.67L102.83 12.91L103.31 13.39L104.35 13.77L118.32 13.77L116.33 17.59L115.19 18.93L114.33 19.31L113 19.51L112.15 19.31L111.67 18.74L111.77 17.98L112.15 17.4L99.13 17.4L97.42 20.37ZM102.36 2.29L101.5 1.43L100.27 0.96L77.74 0.96L74.89 1.63L73.47 2.49L71.95 4.21L62.82 19.79L62.54 20.75L62.63 21.71L63.3 22.57L64.63 23.04L88.77 23.04L90.38 22.66L91.62 21.9L93.61 19.41L102.17 4.78L102.64 3.54ZM88.58 4.88L88.96 5.35L88.96 5.83L88.48 6.88L81.45 18.65L79.93 19.41L78.41 19.51L76.6 19.12L76.22 18.65L76.51 17.5L83.45 5.93L84.49 4.97L85.54 4.59L87.44 4.49ZM67.86 2.77L67.57 2.1L66.91 1.43L65.77 0.96L40.01 0.96L29.08 19.51L5.23 19.51L5.23 23.04L54.27 23.04L55.41 22.85L57.02 22.09L58.16 20.84L61.4 15.11L61.4 13.39L60.45 12.33L62.44 11.76L64.25 10.23L67.67 4.49ZM42.1 19.41L45.43 13.77L51.99 13.77L52.65 14.44L52.37 15.78L50.85 18.26L49.61 19.31L48.47 19.51ZM47.52 10.14L50.94 4.49L57.4 4.49L58.07 5.07L58.07 5.93L56.26 9.08L55.12 10.04L54.27 10.23Z" />
+  </symbol>
+
+  <symbol id="i-phone" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M20.01 15.38C18.78 15.38 17.59 15.18 16.48 14.82C16.13 14.7 15.74 14.79 15.47 15.06L13.9 17.03C11.07 15.68 8.42 13.13 7.01 10.2L8.96 8.54C9.23 8.26 9.31 7.87 9.2 7.52C8.83 6.41 8.64 5.22 8.64 3.99C8.64 3.45 8.19 3 7.65 3H4.19C3.65 3 3 3.24 3 3.99C3 13.28 10.73 21 20.01 21C20.72 21 21 20.37 21 19.82V16.37C21 15.83 20.55 15.38 20.01 15.38Z" />
+  </symbol>
+
+  <symbol id="i-burger" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M3 17C3 17.5523 3.44772 18 4 18H20C20.5523 18 21 17.5523 21 17C21 16.4477 20.5523 16 20 16H4C3.44772 16 3 16.4477 3 17ZM3 12C3 12.5523 3.44772 13 4 13H20C20.5523 13 21 12.5523 21 12C21 11.4477 20.5523 11 20 11H4C3.44772 11 3 11.4477 3 12ZM4 6C3.44772 6 3 6.44772 3 7C3 7.55228 3.44772 8 4 8H20C20.5523 8 21 7.55228 21 7C21 6.44772 20.5523 6 20 6H4Z" />
+  </symbol>
+
+  <symbol id="i-burger-hover" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M3 17C3 17.5523 3.44772 18 4 18H11C11.5523 18 12 17.5523 12 17C12 16.4477 11.5523 16 11 16H4C3.44772 16 3 16.4477 3 17ZM3 12C3 12.5523 3.44772 13 4 13H20C20.5523 13 21 12.5523 21 12C21 11.4477 20.5523 11 20 11H4C3.44772 11 3 11.4477 3 12ZM4 6C3.44772 6 3 6.44772 3 7C3 7.55228 3.44772 8 4 8H15C15.5523 8 16 7.55228 16 7C16 6.44772 15.5523 6 15 6H4Z" />
+  </symbol>
+
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M19.1943 6.41714C19.6393 5.97216 19.6393 5.2507 19.1943 4.80571C18.7493 4.36073 18.0278 4.36073 17.5829 4.80571L12 10.3886L6.41714 4.80572C5.97216 4.36073 5.2507 4.36073 4.80571 4.80571C4.36073 5.2507 4.36073 5.97216 4.80571 6.41714L10.3886 12L4.80572 17.5829C4.36073 18.0278 4.36073 18.7493 4.80571 19.1943C5.2507 19.6393 5.97216 19.6393 6.41714 19.1943L12 13.6114L17.5829 19.1943C18.0278 19.6393 18.7493 19.6393 19.1943 19.1943C19.6393 18.7493 19.6393 18.0278 19.1943 17.5829L13.6114 12L19.1943 6.41714Z" />
+  </symbol>
+
+  
