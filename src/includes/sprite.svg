@@ -19,4 +19,17 @@
     <path fill="currentColor" d="M19.1943 6.41714C19.6393 5.97216 19.6393 5.2507 19.1943 4.80571C18.7493 4.36073 18.0278 4.36073 17.5829 4.80571L12 10.3886L6.41714 4.80572C5.97216 4.36073 5.2507 4.36073 4.80571 4.80571C4.36073 5.2507 4.36073 5.97216 4.80571 6.41714L10.3886 12L4.80572 17.5829C4.36073 18.0278 4.36073 18.7493 4.80571 19.1943C5.2507 19.6393 5.97216 19.6393 6.41714 19.1943L12 13.6114L17.5829 19.1943C18.0278 19.6393 18.7493 19.6393 19.1943 19.1943C19.6393 18.7493 19.6393 18.0278 19.1943 17.5829L13.6114 12L19.1943 6.41714Z" />
   </symbol>
 
-  
+  <symbol id="i-wave" viewBox="0 0 63 76">
+    <rect x="6" y="28" width="3" height="20" rx="1.5" fill="currentColor" />
+    <rect y="33" width="3" height="10" rx="1.5" fill="currentColor" />
+    <rect x="60" y="33" width="3" height="10" rx="1.5" fill="currentColor" />
+    <rect x="12" y="25" width="3" height="26" rx="1.5" fill="currentColor" />
+    <rect x="18" y="16" width="3" height="44" rx="1.5" fill="currentColor" />
+    <rect x="24" y="22" width="3" height="32" rx="1.5" fill="currentColor" />
+    <rect x="30" y="6" width="3" height="64" rx="1.5" fill="currentColor" />
+    <rect x="36" width="3" height="76" rx="1.5" fill="currentColor" />
+    <rect x="42" y="16" width="3" height="44" rx="1.5" fill="currentColor" />
+    <rect x="48" y="23" width="3" height="30" rx="1.5" fill="currentColor" />
+    <rect x="54" y="27" width="3" height="22" rx="1.5" fill="currentColor" />
+  </symbol>
+</svg>
