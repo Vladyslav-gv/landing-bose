@@ -8,7 +8,7 @@ mixin category(item)
           height: 324,
           sizes:
             "(min-width: 1260px) 672px, (min-width: 744px) 392px, calc((100vw - 60px) / 2)",
-          cls: "category__img",
+          cls: item.wide.shift ? "category__img category__img--shift" : "category__img",
         })
       .category__photo.category__photo--narrow
         +picture(item.narrow.image, item.narrow.alt, {

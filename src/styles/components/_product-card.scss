@@ -1,3 +1,5 @@
+@use '../abstracts' as *;
+
 @layer components {
   .product-card {
     display: flex;
@@ -5,8 +7,12 @@
   }
 
   .product-card__media {
-    margin-block-end: 32px;
+    margin-block-end: 24px;
     overflow: hidden;
+
+    @include mq(md) {
+      margin-block-end: 32px;
+    }
   }
 
   .product-card__img {
@@ -28,6 +34,11 @@
     font-weight: 700;
     line-height: var(--lh-compact);
     color: var(--color-ink);
+    white-space: pre-line;
+
+    @include mq(md) {
+      white-space: normal;
+    }
   }
 
   .product-card__category {

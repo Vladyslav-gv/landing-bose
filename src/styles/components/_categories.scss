@@ -3,6 +3,10 @@
 @layer components {
   .categories {
     padding-block-start: var(--section-gap);
+
+    @include mq(md) {
+      padding-block-start: 118px;
+    }
   }
 
   .categories__title {
@@ -21,7 +25,12 @@
     margin-block-end: 40px;
 
     @include mq(md) {
-      gap: 64px;
+      gap: 56px;
+      margin-block-end: 70px;
+    }
+
+    @include mq(lg) {
+      margin-block-end: 62px;
     }
   }
 

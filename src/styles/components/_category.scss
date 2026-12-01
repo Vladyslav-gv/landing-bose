@@ -3,6 +3,14 @@
 @layer components {
   .category__photos {
     margin-block-end: 16px;
+
+    @include mq(md) {
+      margin-block-end: 10px;
+    }
+
+    @include mq(lg) {
+      margin-block-end: 22px;
+    }
   }
 
   .category__photo {
@@ -44,6 +52,14 @@
     aspect-ratio: 1;
     object-fit: cover;
     transition: transform 0.3s ease;
+  }
+
+  .category__img--shift {
+    object-position: 90% center;
+
+    @include mq(md) {
+      object-position: center;
+    }
   }
 
   .category__photo--wide .category__img {

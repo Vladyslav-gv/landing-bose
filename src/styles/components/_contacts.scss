@@ -2,7 +2,11 @@
 
 @layer components {
   .contacts {
-    padding-block: var(--section-gap);
+    padding-block: 98px 94px;
+
+    @include mq(md) {
+      padding-block: var(--section-gap);
+    }
   }
 
   .contacts__title {
@@ -44,7 +48,7 @@
     display: flex;
     flex-direction: column;
     grid-column: 1 / -1;
-    gap: 24px;
+    gap: 20px;
     font-style: normal;
 
     @include mq(md) {

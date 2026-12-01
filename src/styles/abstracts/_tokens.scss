@@ -87,7 +87,8 @@ $tokens: (
     md: 96px,
   ),
   'header-gap': (
-    base: 32px,
+    base: 24px,
+    md: 32px,
   ),
   'logo-w': (
     base: 125px,
@@ -107,7 +108,8 @@ $tokens: (
     lg: 720px,
   ),
   'hero-offset': (
-    base: 64px,
+    base: 40px,
+    md: 64px,
   ),
   'wave-w': (
     base: 48px,
@@ -123,12 +125,12 @@ $tokens: (
     lg: 700px,
   ),
   'banner-h': (
-    base: 200px,
+    base: 220px,
     md: 400px,
     lg: 460px,
   ),
   'section-gap': (
-    base: 64px,
+    base: 92px,
     md: 120px,
   ),
 

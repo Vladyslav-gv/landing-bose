@@ -2,12 +2,16 @@
 
 @layer components {
   .recommended {
-    padding-block-start: var(--section-gap);
+    padding-block-start: 64px;
+
+    @include mq(md) {
+      padding-block-start: var(--section-gap);
+    }
   }
 
   .recommended__title {
     grid-column: 1 / -1;
-    margin-block-end: 48px;
+    margin-block-end: 56px;
 
     @include mq(md) {
       margin-block-end: 64px;
@@ -15,10 +19,14 @@
   }
 
   .recommended__list {
-    row-gap: 40px;
+    row-gap: 48px;
     margin-block: 0;
     padding-block: 0;
     list-style: none;
+
+    @include mq(md) {
+      row-gap: 38px;
+    }
   }
 
   .recommended__item {
